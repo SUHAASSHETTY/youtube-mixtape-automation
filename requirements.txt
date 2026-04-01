@@ -1,0 +1,25 @@
+# crosss fade 
+pydub
+ffmpeg-python
+
+# beat matching 
+librosa
+numpy
+scipy
+
+#frontend
+streamlit
+
+# software
+fastapi
+python-multipart
+uvicorn[standard]
+Pillow
+requests
+aiofiles
+uvicorn
+python-multipart
+
+# experiment notebook
+ipykernel
+matplotlib
