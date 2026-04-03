@@ -1,6 +1,6 @@
 # crosss fade 
 pydub
-ffmpeg-python
+ffmpeg
 
 # beat matching 
 librosa
