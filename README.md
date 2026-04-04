@@ -48,6 +48,13 @@ API endpoints for:
 - Job status polling  
 
 ---
+## SYSTEM ARCHITECTURE 
+
+![System Architecture](system_architecture.png)
+
+---
+
+## PROJECT STRUCTURE
 
 ![alt text](image-1.png)
 
@@ -72,11 +79,6 @@ API endpoints for:
 5. **Download**  
    Streamlit shows links to download final files.
 
----
-
-
-UI available at:  
-👉 http://localhost:8501
 
 ---
 
@@ -93,21 +95,9 @@ UI available at:
 
 ---
 
-## 📝 Notes & Improvements
-
-- Current job store is **in-memory** → wiped on restart  
-- Consider using Redis/SQLite for persistence  
-- Audio loudness normalization can be added (LUFS)  
-- You may add authentication for local privacy  
-- Supports MP3, WAV, FLAC, OGG, AAC, M4A
-
----
-
 ## ❤️ Credits
 
 Created as a modular end-to-end automation project  
 using **Python, FastAPI, Streamlit, FFmpeg, Pydub**.
-
-
 
 
